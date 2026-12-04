@@ -1,4 +1,6 @@
-# SignAR — 15-class sign-language recognition
+# SignTalk — 15-class sign-language recognition
+
+> The Hugging Face Space keeps its original identifier, `SignAR`; this repository and the product page use **SignTalk**.
 
 [![Live demo](https://img.shields.io/badge/🤗%20Space-live%20demo-brightgreen)](https://huggingface.co/spaces/LawrenceBai/SignAR)
 [![License: MIT (code)](https://img.shields.io/badge/License-MIT%20(code)-yellow.svg)](LICENSE)
@@ -91,5 +93,5 @@ Source code and documentation written by Lawrence Bai are MIT-licensed; see [LIC
 ## Links
 
 - Live demo: https://huggingface.co/spaces/LawrenceBai/SignAR
-- Project page: https://nextbai.github.io/en/projects/signar/
+- Project page: https://nextbai.github.io/en/projects/signtalk/
 - Profile: https://github.com/NextBai
