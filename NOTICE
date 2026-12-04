@@ -1,0 +1,15 @@
+SignAR — rights notice
+
+This repository mixes original source code with third-party research data.
+Rights are therefore split:
+
+- Source code and documentation written by Lawrence Bai are licensed under the
+  MIT License in LICENSE.
+- Datasets, audio and image samples, trained model weights, and other research
+  artifacts are NOT licensed under the MIT License. They remain subject to the
+  terms of their respective upstream sources and to any consent or ethics
+  restrictions attached to them. Nothing in this notice grants additional
+  rights over those materials.
+
+If you reuse the model weights or any research artefact, check the upstream
+terms and the consent constraints first. The MIT grant covers code only.

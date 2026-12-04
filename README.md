@@ -86,7 +86,7 @@ The old Zeabur endpoint `https://signar.zeabur.app/` is retired and returns 502.
 
 ## License
 
-Source code and documentation written by Lawrence Bai are MIT-licensed. Datasets, video samples, trained weights, and other research artefacts remain subject to their upstream terms and consent restrictions. See [LICENSE](LICENSE).
+Source code and documentation written by Lawrence Bai are MIT-licensed; see [LICENSE](LICENSE). Datasets, video samples, trained weights, and other research artefacts are **not** MIT-licensed and remain subject to their upstream terms and consent restrictions; see [NOTICE](NOTICE).
 
 ## Links
 
