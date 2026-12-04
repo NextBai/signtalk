@@ -2,7 +2,7 @@
 
 > The Hugging Face Space keeps its original identifier, `SignAR`; this repository and the product page use **SignTalk**.
 
-[![Live demo](https://img.shields.io/badge/🤗%20Space-live%20demo-brightgreen)](https://huggingface.co/spaces/LawrenceBai/SignAR)
+[![Live demo](https://img.shields.io/badge/🤗%20Space-live%20demo-brightgreen)](https://huggingface.co/spaces/LawrenceBai/signtalk)
 [![License: MIT (code)](https://img.shields.io/badge/License-MIT%20(code)-yellow.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 
@@ -18,7 +18,7 @@ Upload a short sign-language clip; the model returns five candidate words with c
 
 ## Live demo
 
-**https://huggingface.co/spaces/LawrenceBai/SignAR**
+**https://huggingface.co/spaces/LawrenceBai/signtalk**
 
 The Gradio Space returns candidate scores, Traditional Chinese glosses, and JSON output. The model loads lazily, so the first request can take a while.
 
@@ -92,6 +92,6 @@ Source code and documentation written by Lawrence Bai are MIT-licensed; see [LIC
 
 ## Links
 
-- Live demo: https://huggingface.co/spaces/LawrenceBai/SignAR
+- Live demo: https://huggingface.co/spaces/LawrenceBai/signtalk
 - Project page: https://nextbai.github.io/en/projects/signtalk/
 - Profile: https://github.com/NextBai
