@@ -29,4 +29,4 @@ ultralytics>=8.0.0           # YOLOv11-pose
 openai>=1.40.0              # OpenAI API，支持最新模型
 
 # Utilities
-python-dotenv==1.0.0
+python-dotenv==1.2.2
