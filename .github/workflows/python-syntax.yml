@@ -2,7 +2,7 @@ name: Python syntax and contract tests
 
 on:
   push:
-    branches: [main]
+    branches: [main, maintenance/socketio-compat]
   pull_request:
     branches: [main]
 
@@ -22,6 +22,10 @@ jobs:
           python-version: "3.11"
       - name: Install pytest
         run: python -m pip install --upgrade pip pytest
+      - name: Install Socket.IO dependencies
+        run: |
+          grep -Ei '^(flask|flask-socketio|python-socketio|python-engineio|werkzeug|eventlet)==' config/requirements.txt > "$RUNNER_TEMP/socket.txt"
+          python -m pip install -r "$RUNNER_TEMP/socket.txt"
       - name: Compile every Python file
         run: python -m compileall -q .
       - name: Contract tests
