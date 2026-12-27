@@ -1279,13 +1279,14 @@ def test_websocket():
 def cleanup_resources():
     """應用關閉時清理所有資源"""
     print("\n🧹 應用關閉中，清理資源...")
-    try:
-        # 清理所有 MediaPipe 實例（使用 pool 的清理方法）
-        MediaPipePosePool.close_all()
-        SelfieSegmentationPool.close_all()
-        print("✅ 已清理所有 MediaPipe 資源")
-    except Exception as e:
-        print(f"⚠️ 清理 MediaPipe 資源時出錯: {e}")
+    if PREPROCESSOR_ENABLED:
+        try:
+            # 清理所有 MediaPipe 實例（使用 pool 的清理方法）
+            MediaPipePosePool.close_all()
+            SelfieSegmentationPool.close_all()
+            print("✅ 已清理所有 MediaPipe 資源")
+        except Exception as e:
+            print(f"⚠️ 清理 MediaPipe 資源時出錯: {e}")
 
     print("👋 應用已關閉\n")
 
