@@ -19,7 +19,7 @@ mediapipe
 
 # Data Processing
 numpy==1.26.4
-tqdm==4.66.1
+tqdm==4.66.3
 
 # OpenAI
 # YOLO 骨架檢測
