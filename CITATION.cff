@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your work."
+type: software
+title: "SignTalk: 15-class sign language recognition"
+authors:
+  - family-names: Bai
+    given-names: Lawrence
+repository-code: "https://github.com/NextBai/signtalk"
+license: MIT
